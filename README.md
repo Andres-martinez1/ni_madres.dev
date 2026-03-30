@@ -1,2 +1,2 @@
 # ni_madres.dev
-Reclución de conocimientos y rechonchas para sobrevivir.
+Reclución de conocimientos y recochas para sobrevivir en el mundo del desarrollo.
